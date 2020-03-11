@@ -1,7 +1,7 @@
 # Display first page and allow Exit
 ## Flow Design
 
-[[image:Feature-1-1-Flow.jpg]]
+[[images/Feature-1.1-Flow.jpg]]
 
 ## Tracer Bullet
 is implemented in [Revision  69474a558c](https://object-zoo.assembla.com/code/appkata-csv/git/nodes?rev=69474a558cc83f71a1df6eb82fa83da153d12683).
